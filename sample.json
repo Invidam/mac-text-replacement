@@ -1,0 +1,20 @@
+[
+  {"name": ":mkt", "id": "마케팅팀"},
+  {"name": ":dev", "id": "개발팀"},
+  {"name": ":hr", "id": "인사팀"},
+  {"name": ":fin", "id": "재무팀"},
+  {"name": ":addr", "id": "서울특별시 강남구 테헤란로 123"},
+
+  {"name": ":email", "id": "contact@example.com"},
+  {"name": ":tel", "id": "02-1234-5678"},
+  {"name": ":sig", "id": "Best regards, Hong Gildong"},
+  {"name": ":zoom", "id": "https://zoom.us/j/1234567890"},
+
+  {"name": ":gg", "id": "수고하셨습니다"},
+  {"name": ":thx", "id": "감사합니다"},
+  {"name": ":hello", "id": "안녕하세요, 반갑습니다"},
+
+  {"name": ":btw", "id": "by the way"},
+  {"name": ":lgtm", "id": "Looks good to me"},
+  {"name": ":wip", "id": "Work in progress"}
+]
